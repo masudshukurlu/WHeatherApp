@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    /* Blue sky fading to green grass */
+    background: linear-gradient(to bottom, #4a90e2 0%, #87ceeb 45%, #a8d98a 75%, #4caf50 100%);
+    color: #1c2733;
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    border-radius: 20px;
+    /* Frosted glass effect */
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    color: #15314b;
+}
+
+.search {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.search input {
+    flex: 1;
+    padding: 0.7rem 0.9rem;
+    font-size: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    outline: none;
+}
+
+.search input:focus {
+    border-color: #4a90e2;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.search button {
+    padding: 0.7rem 1.1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: #4a90e2;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.search button:hover {
+    background: #3a7bc8;
+}
+
+.result .city {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: #15314b;
+}
+
+.result .temp {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: #15314b;
+}
+
+.details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.25rem;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.details span {
+    white-space: nowrap;
+}
+
+.status {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    color: #15314b;
+}
+
+.status.error {
+    color: #b00020;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none;
+}

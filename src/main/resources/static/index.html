@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1 class="title">Weather</h1>
+
+        <form id="search-form" class="search">
+            <input
+                id="city-input"
+                type="text"
+                placeholder="Enter a city..."
+                autocomplete="off"
+                aria-label="City name"
+            />
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Result area: only one of these is visible at a time -->
+        <section id="result" class="result hidden">
+            <h2 id="city" class="city"></h2>
+            <p id="temp" class="temp"></p>
+            <div class="details">
+                <span id="feels-like"></span>
+                <span id="humidity"></span>
+                <span id="description"></span>
+                <span id="wind"></span>
+            </div>
+        </section>
+
+        <p id="status" class="status hidden"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
